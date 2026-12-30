@@ -23,6 +23,8 @@ SELECT 'CREATE DATABASE timetable'            WHERE NOT EXISTS (SELECT FROM pg_d
 -- Database: campus_agent
 -- ============================================================
 
+\connect campus_agent
+
 --
 -- PostgreSQL database dump
 --
@@ -35,7 +37,6 @@ SELECT 'CREATE DATABASE timetable'            WHERE NOT EXISTS (SELECT FROM pg_d
 SET statement_timeout = 0;
 SET lock_timeout = 0;
 SET idle_in_transaction_session_timeout = 0;
-SET transaction_timeout = 0;
 SET client_encoding = 'UTF8';
 SET standard_conforming_strings = on;
 SELECT pg_catalog.set_config('search_path', '', false);
@@ -1050,6 +1051,8 @@ ALTER TABLE ONLY public.users
 -- Database: mess_menu
 -- ============================================================
 
+\connect mess_menu
+
 --
 -- PostgreSQL database dump
 --
@@ -1062,7 +1065,6 @@ ALTER TABLE ONLY public.users
 SET statement_timeout = 0;
 SET lock_timeout = 0;
 SET idle_in_transaction_session_timeout = 0;
-SET transaction_timeout = 0;
 SET client_encoding = 'UTF8';
 SET standard_conforming_strings = on;
 SELECT pg_catalog.set_config('search_path', '', false);
@@ -1222,6 +1224,8 @@ CREATE INDEX idx_temporary_hostel_day ON public.temporary USING btree (lower(hos
 -- Database: bus_schedule
 -- ============================================================
 
+\connect bus_schedule
+
 --
 -- PostgreSQL database dump
 --
@@ -1234,7 +1238,6 @@ CREATE INDEX idx_temporary_hostel_day ON public.temporary USING btree (lower(hos
 SET statement_timeout = 0;
 SET lock_timeout = 0;
 SET idle_in_transaction_session_timeout = 0;
-SET transaction_timeout = 0;
 SET client_encoding = 'UTF8';
 SET standard_conforming_strings = on;
 SELECT pg_catalog.set_config('search_path', '', false);
@@ -1514,6 +1517,8 @@ CREATE INDEX idx_bus_schedule_start_dest ON public.bus_schedule USING btree (sta
 -- Database: room_booking
 -- ============================================================
 
+\connect room_booking
+
 --
 -- PostgreSQL database dump
 --
@@ -1526,7 +1531,6 @@ CREATE INDEX idx_bus_schedule_start_dest ON public.bus_schedule USING btree (sta
 SET statement_timeout = 0;
 SET lock_timeout = 0;
 SET idle_in_transaction_session_timeout = 0;
-SET transaction_timeout = 0;
 SET client_encoding = 'UTF8';
 SET standard_conforming_strings = on;
 SELECT pg_catalog.set_config('search_path', '', false);
@@ -2177,6 +2181,8 @@ ALTER TABLE ONLY public.rooms
 -- Database: complaints
 -- ============================================================
 
+\connect complaints
+
 --
 -- PostgreSQL database dump
 --
@@ -2189,7 +2195,6 @@ ALTER TABLE ONLY public.rooms
 SET statement_timeout = 0;
 SET lock_timeout = 0;
 SET idle_in_transaction_session_timeout = 0;
-SET transaction_timeout = 0;
 SET client_encoding = 'UTF8';
 SET standard_conforming_strings = on;
 SELECT pg_catalog.set_config('search_path', '', false);
@@ -3505,6 +3510,8 @@ ALTER TABLE ONLY public.complaints
 -- Database: organization_agent
 -- ============================================================
 
+\connect organization_agent
+
 --
 -- PostgreSQL database dump
 --
@@ -3517,7 +3524,6 @@ ALTER TABLE ONLY public.complaints
 SET statement_timeout = 0;
 SET lock_timeout = 0;
 SET idle_in_transaction_session_timeout = 0;
-SET transaction_timeout = 0;
 SET client_encoding = 'UTF8';
 SET standard_conforming_strings = on;
 SELECT pg_catalog.set_config('search_path', '', false);
@@ -92715,6 +92721,8 @@ ALTER TABLE ONLY public.timetable
 -- Database: notice_board
 -- ============================================================
 
+\connect notice_board
+
 --
 -- PostgreSQL database dump
 --
@@ -92727,7 +92735,6 @@ ALTER TABLE ONLY public.timetable
 SET statement_timeout = 0;
 SET lock_timeout = 0;
 SET idle_in_transaction_session_timeout = 0;
-SET transaction_timeout = 0;
 SET client_encoding = 'UTF8';
 SET standard_conforming_strings = on;
 SELECT pg_catalog.set_config('search_path', '', false);
@@ -92801,6 +92808,8 @@ ALTER TABLE ONLY public.notices
 -- Database: timetable
 -- ============================================================
 
+\connect timetable
+
 --
 -- PostgreSQL database dump
 --
@@ -92813,7 +92822,6 @@ ALTER TABLE ONLY public.notices
 SET statement_timeout = 0;
 SET lock_timeout = 0;
 SET idle_in_transaction_session_timeout = 0;
-SET transaction_timeout = 0;
 SET client_encoding = 'UTF8';
 SET standard_conforming_strings = on;
 SELECT pg_catalog.set_config('search_path', '', false);
