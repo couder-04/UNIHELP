@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.svg" width="100%" alt="UniHelp: One assistant for everything on campus" /></p>
+
 # UniHelp — an agent-first campus operations layer
 
 UniHelp is an A2A (Agent-to-Agent) JSON-RPC service that sits in front of a
